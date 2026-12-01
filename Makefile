@@ -1,13 +1,11 @@
 .POSIX:
 .SUFFIXES:
 
-LIBS != pkg-config --libs-only-l --libs-only-L sdl3 sdl3-image egl
-
 betamine:
-	hare build $(LIBS) cmd/betamine
+	hare build cmd/betamine
 
 run:
-	hare run $(LIBS) cmd/betamine
+	hare run cmd/betamine
 
 check:
 	hare test
